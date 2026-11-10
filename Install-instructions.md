@@ -48,7 +48,7 @@ pip install -r requirements.txt
 Run the main application script:
 
 ```bash
-python3 .\main.py
+python3 main.py
 ```
 
 By default, the web interface starts on http://**IP_ADDRESS**:8080
