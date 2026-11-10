@@ -3,3 +3,6 @@
 
 For more infos about elmuth, consult the Readme:
 * [README](https://github.com/HIATUS-FILMS/elmuth/blob/main/README.md)
+
+If you want to install the nightly version:
+* [Installation](https://github.com/HIATUS-FILMS/elmuth/wiki/Install-instructions)
