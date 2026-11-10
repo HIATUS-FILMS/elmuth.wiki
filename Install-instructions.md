@@ -1,6 +1,4 @@
-# Installation
-
-## Prerequisites
+# Prerequisites
 
 * [ffplayout](https://github.com/ffplayout/ffplayout) engine up and running. **elmuth** acts as a management interface and scheduler; it communicates with **ffplayout** via its API.
 * Python 3.14+. You can check your current version in terminal:
@@ -10,7 +8,7 @@ python3 --version
 
 * Git installed on your system to clone the repository.
 
-## Step 1: Clone the Repository
+# Step 1: Clone the Repository
 
 Clone the **elmuth** repo and navigate to the project directory:
 
@@ -19,7 +17,7 @@ git clone https://github.com/HIATUS-FILMS/elmuth.git
 cd elmuth
 ```
 
-## Step 2: Initialise a Virtual Environment
+# Step 2: Initialise a Virtual Environment
 
 It is recommended to use a Python virtual environment to keep dependencies isolated:
 
@@ -36,7 +34,7 @@ python -m venv venv
 .\venv\Scripts\Activate.ps1
 ```
 
-## Step 3: Install Dependencies
+# Step 3: Install Dependencies
 
 Install all required Python packages via pip:
 
@@ -45,7 +43,7 @@ pip install -r requirements.txt
 ```
 
 
-## Step 4: Launch Elmuth
+# Step 4: Launch Elmuth
 
 Run the main application script:
 
@@ -55,7 +53,7 @@ python3 .\main.py
 
 By default, the web interface starts on http://**IP_ADDRESS**:8080
 
-## Step 5: Initial Setup Wizard
+# Step 5: Initial Setup Wizard
 
 On first launch, navigate to the setup page in your web browser:
 
